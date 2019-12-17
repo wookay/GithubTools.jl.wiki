@@ -1,3 +1,4 @@
+https://github.com/JuliaLang/julia/stargazers
 ```
 2019-11-15T23:40:33.699 JuliaLang/julia 24323
 2019-11-19T01:43:50.294 JuliaLang/julia 24344
@@ -12,4 +13,5 @@
 2019-12-09T18:31:25.172 JuliaLang/julia 24729
 2019-12-11T21:58:10.913 JuliaLang/julia 24746
 2019-12-15T21:50:49.716 JuliaLang/julia 24786
+2019-12-17T21:40:50.93 JuliaLang/julia 24816
 ```
