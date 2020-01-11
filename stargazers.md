@@ -24,4 +24,5 @@ https://github.com/JuliaLang/julia/stargazers
 2020-01-01T11:55:45.594 JuliaLang/julia 24973
 2020-01-02T18:12:27.716 JuliaLang/julia 24989
 2020-01-04T18:48:34.536 JuliaLang/julia 25026
+2020-01-12T03:55:14.719 JuliaLang/julia 25093
 ```
